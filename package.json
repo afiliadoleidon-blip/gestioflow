@@ -1,0 +1,11 @@
+{
+  "name": "gestioflow",
+  "private": true,
+  "description": "GestioFlow: FastAPI backend + React frontend. `npm run dev` starts both.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix frontend run typecheck"
+  }
+}

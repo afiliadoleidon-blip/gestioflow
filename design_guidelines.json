@@ -1,0 +1,246 @@
+{
+  "project_name": "ServiceFlow",
+  "tagline": "Tu negocio, más fácil.",
+  "locale": "es-ES",
+  "currency": "EUR (€)",
+  "date_format": "DD/MM/YYYY",
+  "archetype": "ARCHETYPE 1: ORGANIC & EARTHY & PRECISION PRO (Electrical Services Craft)",
+  "colors": {
+    "palette": {
+      "dark_green": "#102D2A",
+      "primary_green": "#16866A",
+      "primary_green_hover": "#126B54",
+      "primary_green_active": "#0E5442",
+      "light_green": "#DDF2E9",
+      "light_green_subtle": "#EBF8F2",
+      "white": "#FFFFFF",
+      "light_gray": "#F3F5F5",
+      "border_gray": "#E2E8E6",
+      "text_main": "#102D2A",
+      "text_muted": "#4B615E",
+      "amber_warning": "#D97706",
+      "amber_bg": "#FEF3C7",
+      "emerald_success": "#059669",
+      "emerald_bg": "#D1FAE5",
+      "rose_danger": "#DC2626",
+      "rose_bg": "#FEE2E2",
+      "blue_info": "#0284C7",
+      "blue_bg": "#E0F2FE"
+    },
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F3F5F5",
+        "on_bg": "#102D2A",
+        "on_bg_muted": "#4B615E",
+        "roles": {
+          "link": "#16866A",
+          "error": "#DC2626",
+          "success": "#059669",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#102D2A",
+        "on_bg_muted": "#4B615E",
+        "roles": {
+          "link": "#16866A",
+          "error": "#DC2626",
+          "success": "#059669",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#102D2A",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#DDF2E9",
+        "roles": {
+          "link": "#DDF2E9",
+          "error": "#FCA5A5",
+          "success": "#6EE7B7",
+          "warning": "#FCD34D"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "solid",
+        "bg": "#102D2A",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#DDF2E9",
+        "roles": {
+          "link": "#DDF2E9",
+          "error": "#FCA5A5",
+          "success": "#6EE7B7",
+          "warning": "#FCD34D"
+        }
+      },
+      {
+        "name": "badge_success",
+        "kind": "solid",
+        "bg": "#DDF2E9",
+        "on_bg": "#0E5442",
+        "on_bg_muted": "#126B54"
+      },
+      {
+        "name": "badge_warning",
+        "kind": "solid",
+        "bg": "#FEF3C7",
+        "on_bg": "#92400E",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "badge_danger",
+        "kind": "solid",
+        "bg": "#FEE2E2",
+        "on_bg": "#991B1B",
+        "on_bg_muted": "#B91C1C"
+      },
+      {
+        "name": "badge_info",
+        "kind": "solid",
+        "bg": "#E0F2FE",
+        "on_bg": "#075985",
+        "on_bg_muted": "#0369A1"
+      }
+    ],
+    "accent": "#16866A",
+    "on_accent": "#FFFFFF"
+  },
+  "typography": {
+    "headline_font": "Plus Jakarta Sans",
+    "body_font": "DM Sans",
+    "mono_font": "JetBrains Mono",
+    "css_import": "@import \"@fontsource-variable/plus-jakarta-sans\";\n@import \"@fontsource-variable/dm-sans\";\n@import \"@fontsource-variable/jetbrains-mono\";",
+    "scale_px": {
+      "display": 52,
+      "h1": 38,
+      "h2": 28,
+      "h3": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "tracking_headlines": "tracking-tight",
+      "tracking_overlines": "tracking-[0.18em] uppercase text-xs font-semibold",
+      "line_height_headers": "leading-tight",
+      "line_height_body": "leading-relaxed"
+    }
+  },
+  "entry_surfaces": {
+    "/": "editorial split landing — value proposition and trial CTA on left, interactive electrical budget live simulator on right",
+    "/login": "branded split auth — dark green trust & features showcase left, clean email/password form card right",
+    "/register": "branded split registration — electrician onboarding benefits left, quick sign-up form with business name right",
+    "/forgot-password": "minimalist centered branded card with instant recovery link generator and back to login",
+    "/dashboard": "command center — mobile bottom-nav / desktop sidebar, quick actions bar, KPI cards, pending budget alerts, recent activity feed"
+  },
+  "layout_and_navigation": {
+    "mobile_first_strategy": {
+      "bottom_bar": "Fixed bottom navigation bar on mobile (h-16 bg-white/95 backdrop-blur-md border-t border-slate-200) with 5 primary touch targets: Inicio (Dashboard), Presupuestos (Budgets), Clientes (Clients), Servicios (Services), Asistente IA (AI Copilot).",
+      "floating_action_button": "Quick Action '+' floating button on mobile bottom bar to instantly create Budget, Client, Service or Voice Note.",
+      "touch_targets": "Minimum 48px touch targets for all action buttons, field toggles, and status switchers."
+    },
+    "desktop_strategy": {
+      "sidebar": "Fixed sleek left navigation sidebar (w-64 bg-[#102D2A] text-white p-6 flex flex-col justify-between) with brand logo, module links, active indicator in #16866A, user profile summary, and subscription badge."
+    },
+    "bento_grid_rules": {
+      "dashboard_grid": "grid-cols-1 md:grid-cols-12 gap-5",
+      "kpi_spans": "col-span-1 md:col-span-3 (Revenue, Unpaid invoices, Active budgets, Completed jobs)",
+      "main_action_span": "col-span-1 md:col-span-8 (Follow-up alerts & quick action shortcuts)",
+      "activity_span": "col-span-1 md:col-span-4 (Recent activity feed & notifications)"
+    }
+  },
+  "modules_specification": {
+    "dashboard": {
+      "kpis": [
+        "Ingresos del Mes (€)",
+        "Cobros Pendientes (€)",
+        "Presupuestos por Aceptar (€)",
+        "Servicios Completados (Nº)"
+      ],
+      "follow_up_alerts_card": "Alerts for budgets sent > configurable N days without response with one-click 'Enviar recordatorio WhatsApp/Email'",
+      "quick_actions": ["+ Nuevo Presupuesto", "+ Nuevo Cliente", "+ Registrar Servicio", "Asistente IA por Voz"]
+    },
+    "budgets": {
+      "statuses": ["Borrador", "Enviado", "Aceptado", "Rechazado", "Caducado"],
+      "line_items_structure": {
+        "materials": "Array of { id, description, quantity, unit, unit_price, total }",
+        "labor": "Labor hours * hourly rate (€/h)",
+        "additional_costs": "Displacement / Urgency fee / Special permits",
+        "discount_percent": "0-100%",
+        "vat_percent": "Configurable (default 21% general or 10% reform)",
+        "totals_calculation": "Subtotal, Descuento, Base Imponible, IVA (€), Total Presupuesto (€)"
+      },
+      "actions": [
+        "Guardar / Editar",
+        "Duplicar presupuesto",
+        "Generar e Imprimir PDF oficial con NIF y datos empresa",
+        "Compartir por WhatsApp con mensaje preconfigurado",
+        "Enviar por Email oficial",
+        "Cambiar estado"
+      ]
+    },
+    "services": {
+      "fields": ["Cliente", "Descripción de la avería/instalación", "Fecha y Hora", "Materiales empleados", "Mano de obra", "Precio final", "Estado (Programado, En curso, Completado, Facturado)", "Notas y fotos"]
+    },
+    "clients": {
+      "fields": ["Nombre / Razón Social", "NIF/CIF", "Teléfono", "Email", "Dirección completa", "Notas técnicas / Código de acceso"],
+      "detail_view": "Historial de presupuestos asociados, servicios realizados, facturación acumulada"
+    },
+    "finance": {
+      "views": [
+        "Resumen de Ingresos vs Gastos",
+        "Registro de Pagos Recibidos y Pendientes",
+        "Gestión de Gastos (Materiales en almacén, gasolina, herramientas, cuota autónomos)",
+        "Gráfica mensual de rentabilidad estimada"
+      ]
+    },
+    "ai_assistant": {
+      "capabilities": [
+        "Crear borrador de presupuesto a partir de texto libre o nota de voz (Ej: 'Instalación de cuadro eléctrico con IGA de 25A, 4 diferenciales y 8 magnetotérmicos en piso de 80m2')",
+        "Dictado por voz nativo mediante Web Speech API en español",
+        "Sugerir materiales habituales y precios de referencia para electricistas en España",
+        "Redactar mensajes comerciales cordiales para WhatsApp/Email",
+        "Detectar presupuestos sin respuesta y sugerir mensaje de seguimiento persuasivo"
+      ]
+    },
+    "automatic_follow_up": {
+      "rules": "Recordatorio automático si estado es 'Enviado' tras N días (configurable en ajustes, ej. 3 días)",
+      "whatsapp_one_click": "Genera enlace directo wa.me/{telefono}?text={mensaje_codificado}"
+    },
+    "subscription": {
+      "plan_price": "19,90 € / mes",
+      "free_trial_days": 14,
+      "features": ["Presupuestos ilimitados", "Asistente IA Gemini 3 Flash", "Dictado por voz", "PDFs profesionales", "Seguimiento automático", "Exportación contable"],
+      "stripe_test_mode": "Integración con Stripe Checkout en modo test y gestión de suscripción"
+    },
+    "settings": {
+      "business_profile": ["Nombre comercial", "Titular", "NIF/CIF", "Dirección", "Teléfono", "Email", "IBAN para pagos", "Logo de empresa"],
+      "defaults": ["IVA por defecto (21% / 10%)", "Días de validez de presupuestos (15/30 días)", "Días para alerta de seguimiento (3/5/7 días)", "Tarifa hora mano de obra (€/h)"]
+    }
+  },
+  "motion_and_interactions": {
+    "page_transitions": "opacity: 0 to 1, y: 6 to 0, transition: 0.2s ease-out",
+    "modals_sheets": "slide up on mobile sheet, fade-in on desktop dialog",
+    "feedback": "Sonner toasts for save, status changes, PDF generation, WhatsApp link opening, AI generation complete",
+    "micro_interactions": "Haptic-feeling subtle scale on mobile primary buttons active:scale-[0.98]"
+  },
+  "accessibility": {
+    "contrast_standard": "APCA and WCAG AA compliant. Minimum 4.5:1 for all text against backgrounds.",
+    "data_testids": "All buttons, inputs, tabs, budget row actions, modal triggers, and status badges MUST include semantic data-testid in kebab-case (e.g. data-testid='create-budget-button', data-testid='budget-status-select', data-testid='ai-voice-dictate-btn', data-testid='client-search-input').",
+    "screen_readers": "Aria labels on all icon-only buttons (voice mic, WhatsApp share, PDF download, delete row)."
+  },
+  "instructions_to_main_agent": [
+    "Install necessary packages if needed, but remember lucide-react, recharts, motion, date-fns, sonner, and @base-ui/react are already available.",
+    "Implement Web Speech API (webkitSpeechRecognition/SpeechRecognition) for the Spanish voice dictation button in the AI Assistant & Budget editor with visual waveform/pulse animation.",
+    "Seed realistic Spanish electrician data: clients with Spanish names (e.g., 'Comunidad de Propietarios Calle Mayor 14', 'Restaurante El Candil', 'Marta Gómez'), budgets with real electrical items (PIA 16A, Magnetotérmico Schneider, Cable libre de halógenos 2.5mm, Boletín eléctrico CIE, Boletín Azul, Cuadro de mando y protección), realistic € prices.",
+    "Ensure numbers are formatted in Spanish notation (e.g., 1.250,50 €) and dates in DD/MM/YYYY.",
+    "Implement full PDF generation/preview and working WhatsApp share links (https://wa.me/...) with polite Spanish templates.",
+    "Provide responsive dual layout: clean desktop sidebar and ultra-usable mobile bottom bar with large touch targets for on-site electrician use."
+  ]
+}

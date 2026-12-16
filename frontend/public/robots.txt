@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /panel
+Disallow: /clientes
+Disallow: /presupuestos
+Disallow: /servicios
+Disallow: /finanzas
+Disallow: /asistente
+Disallow: /seguimiento
+Disallow: /ajustes
+Disallow: /pago
+Disallow: /api/
+
+Sitemap: https://gestioflow.app/sitemap.xml

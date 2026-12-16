@@ -1,0 +1,4 @@
+# Keep Linux line endings in the repo and on disk: the Emergent pod (Linux) runs these files.
+* text=auto eol=lf
+*.png binary
+*.ico binary
